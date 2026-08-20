@@ -1,0 +1,52 @@
+.readings-card { display: flex; flex-direction: column; gap: 16px; }
+.section-title { font-size: 1.05rem; font-weight: 700; color: var(--gray-900); }
+
+.readings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+.reading-item {
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1.5px solid transparent;
+}
+.reading-good   { background: var(--green-50);  border-color: var(--green-100); }
+.reading-low    { background: var(--yellow-50); border-color: var(--yellow-100); }
+.reading-high   { background: var(--red-50);    border-color: var(--red-100); }
+
+.reading-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.reading-param { font-size: 0.8rem; font-weight: 600; color: var(--gray-700); }
+
+.reading-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.status-good { background: var(--green-100); color: var(--green-600); }
+.status-low  { background: var(--yellow-100); color: var(--yellow-600); }
+.status-high { background: var(--red-100); color: var(--red-600); }
+
+.reading-value { display: flex; align-items: baseline; gap: 2px; }
+.reading-number { font-size: 1.6rem; font-weight: 700; color: var(--gray-900); }
+.reading-unit   { font-size: 0.8rem; color: var(--gray-500); }
+.reading-unreadable { font-size: 0.875rem; color: var(--gray-400); font-style: italic; }
+
+.reading-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 2px;
+}
+.reading-ideal { font-size: 0.72rem; color: var(--gray-500); }
+.reading-color { font-size: 0.72rem; color: var(--gray-400); font-style: italic; }

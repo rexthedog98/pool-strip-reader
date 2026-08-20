@@ -1,0 +1,60 @@
+.volume-card { display: flex; flex-direction: column; gap: 12px; }
+.volume-hint { font-size: 0.825rem; color: var(--gray-500); margin-top: -6px; }
+
+.volume-controls {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.volume-slider {
+  flex: 1;
+  min-width: 180px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--blue-100);
+  appearance: none;
+  outline: none;
+  cursor: pointer;
+}
+.volume-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  border: 3px solid #fff;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+.volume-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--blue-600);
+  border: 3px solid #fff;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+}
+
+.volume-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gray-50);
+  border: 1.5px solid var(--gray-200);
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+.volume-input {
+  width: 90px;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  outline: none;
+}
+.volume-input::-webkit-inner-spin-button { opacity: 1; }
+.volume-unit { font-size: 0.8rem; color: var(--gray-500); }

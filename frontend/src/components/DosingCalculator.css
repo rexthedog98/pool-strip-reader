@@ -1,0 +1,40 @@
+.dosing-card { display: flex; flex-direction: column; gap: 14px; }
+.dosing-hint { font-size: 0.825rem; color: var(--gray-500); margin-top: -8px; }
+.dosing-empty { font-size: 0.875rem; color: var(--gray-500); }
+
+.dosing-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
+  list-style: none;
+}
+
+.dosing-item {
+  background: var(--blue-50);
+  border: 1.5px solid var(--blue-100);
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dosing-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.dosing-param { font-size: 0.8rem; font-weight: 700; color: var(--gray-700); }
+
+.dosing-direction {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.dosing-raise { background: var(--green-100); color: var(--green-600); }
+.dosing-lower { background: var(--red-100); color: var(--red-600); }
+
+.dosing-product { font-size: 0.85rem; font-weight: 600; color: var(--gray-900); }
+.dosing-amount { font-size: 1.25rem; font-weight: 700; color: var(--blue-700); }
+.dosing-detail { font-size: 0.72rem; color: var(--gray-500); }
